@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>בנייה CRM — ניהול לקוחות</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">◭</span>
+    <div>
+      <h1>אבני דרך בנייה</h1>
+      <p>מערכת ניהול לקוחות ופרויקטים</p>
+    </div>
+  </div>
+  <div class="user">
+    <span class="avatar">מל</span>
+    <span>מנהל מערכת</span>
+  </div>
+</header>
+
+<div class="layout">
+
+  <nav class="sidebar">
+    <a class="active" href="#">לוח בקרה</a>
+    <a href="#leads">לידים</a>
+    <a href="#clients">לקוחות</a>
+    <a href="#projects">פרויקטים</a>
+    <a href="#tasks">משימות</a>
+    <a href="#new">לקוח חדש</a>
+  </nav>
+
+  <main>
+
+    <section class="cards">
+      <div class="card">
+        <span class="label">לידים חדשים</span>
+        <strong>24</strong>
+        <span class="trend up">+12% מהחודש שעבר</span>
+      </div>
+      <div class="card">
+        <span class="label">לקוחות פעילים</span>
+        <strong>87</strong>
+        <span class="trend up">+5 לקוחות</span>
+      </div>
+      <div class="card">
+        <span class="label">פרויקטים בביצוע</span>
+        <strong>13</strong>
+        <span class="trend">3 לקראת מסירה</span>
+      </div>
+      <div class="card">
+        <span class="label">מחזור צפוי</span>
+        <strong>₪14.2M</strong>
+        <span class="trend up">+8.4%</span>
+      </div>
+    </section>
+
+    <section class="panel" id="clients">
+      <div class="panel-head">
+        <h2>לקוחות</h2>
+        <input class="search" type="search" placeholder="חיפוש לקוח, פרויקט או טלפון...">
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>לקוח</th>
+            <th>איש קשר</th>
+            <th>טלפון</th>
+            <th>פרויקט</th>
+            <th>שווי</th>
+            <th>סטטוס</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="strong">אלמוג נדל״ן בע״מ</td>
+            <td>דנה אלמוג</td>
+            <td>052-4471190</td>
+            <td>מגדל אשכול, רמת גן</td>
+            <td>₪4,800,000</td>
+            <td><span class="tag green">בביצוע</span></td>
+          </tr>
+          <tr>
+            <td class="strong">משפחת כהן</td>
+            <td>יוסי כהן</td>
+            <td>054-8823410</td>
+            <td>וילה פרטית, כפר סבא</td>
+            <td>₪1,250,000</td>
+            <td><span class="tag blue">בתכנון</span></td>
+          </tr>
+          <tr>
+            <td class="strong">עיריית מודיעין</td>
+            <td>רו״ח שרון לוי</td>
+            <td>08-9726300</td>
+            <td>שיפוץ בית ספר רבין</td>
+            <td>₪2,900,000</td>
+            <td><span class="tag orange">ממתין לאישור</span></td>
+          </tr>
+          <tr>
+            <td class="strong">גלים יזמות</td>
+            <td>אבי גלים</td>
+            <td>050-3319087</td>
+            <td>4 בנייני מדורג, חדרה</td>
+            <td>₪3,400,000</td>
+            <td><span class="tag green">בביצוע</span></td>
+          </tr>
+          <tr>
+            <td class="strong">ש. ברקוביץ׳ ובניו</td>
+            <td>שמעון ברקוביץ׳</td>
+            <td>053-7740025</td>
+            <td>מרכז לוגיסטי, קיסריה</td>
+            <td>₪6,150,000</td>
+            <td><span class="tag gray">הצעת מחיר</span></td>
+          </tr>
+          <tr>
+            <td class="strong">משפחת סבן</td>
+            <td>ליאור סבן</td>
+            <td>058-6612934</td>
+            <td>תוספת בנייה, הרצליה</td>
+            <td>₪640,000</td>
+            <td><span class="tag red">בטיפול חוזר</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <div class="two-col">
+
+      <section class="panel" id="projects">
+        <div class="panel-head"><h2>התקדמות פרויקטים</h2></div>
+        <ul class="progress-list">
+          <li>
+            <div><span>מגדל אשכול, רמת גן</span><span class="pct">78%</span></div>
+            <div class="bar"><i style="width:78%"></i></div>
+          </li>
+          <li>
+            <div><span>4 בנייני מדורג, חדרה</span><span class="pct">45%</span></div>
+            <div class="bar"><i style="width:45%"></i></div>
+          </li>
+          <li>
+            <div><span>וילה פרטית, כפר סבא</span><span class="pct">20%</span></div>
+            <div class="bar"><i style="width:20%"></i></div>
+          </li>
+          <li>
+            <div><span>שיפוץ בית ספר רבין</span><span class="pct">92%</span></div>
+            <div class="bar"><i style="width:92%"></i></div>
+          </li>
+          <li>
+            <div><span>תוספת בנייה, הרצליה</span><span class="pct">10%</span></div>
+            <div class="bar"><i style="width:10%"></i></div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="panel" id="tasks">
+        <div class="panel-head"><h2>משימות להיום</h2></div>
+        <ul class="tasks">
+          <li><input type="checkbox" checked><span>שליחת הצעת מחיר לש. ברקוביץ׳</span><small>אתמול</small></li>
+          <li><input type="checkbox"><span>פגישה באתר — מגדל אשכול</span><small>10:30</small></li>
+          <li><input type="checkbox"><span>חתימה על היתר בנייה, כפר סבא</span><small>13:00</small></li>
+          <li><input type="checkbox"><span>מעקב תשלום — עיריית מודיעין</span><small>היום</small></li>
+          <li><input type="checkbox"><span>הזמנת בטון B30 לחדרה</span><small>מחר</small></li>
+        </ul>
+      </section>
+
+    </div>
+
+    <section class="panel" id="new">
+      <div class="panel-head"><h2>הוספת לקוח חדש</h2></div>
+      <form class="form">
+        <label>שם הלקוח / חברה<input type="text" placeholder="לדוגמה: אלמוג נדל״ן בע״מ"></label>
+        <label>איש קשר<input type="text" placeholder="שם מלא"></label>
+        <label>טלפון<input type="tel" placeholder="050-0000000"></label>
+        <label>דוא״ל<input type="email" placeholder="name@example.com"></label>
+        <label>סוג פרויקט
+          <select>
+            <option>בנייה למגורים</option>
+            <option>בנייה מסחרית</option>
+            <option>שיפוצים</option>
+            <option>תשתיות ועבודות עפר</option>
+            <option>פרויקט ציבורי</option>
+          </select>
+        </label>
+        <label>שווי משוער (₪)<input type="number" placeholder="1000000"></label>
+        <label class="full">הערות<textarea rows="3" placeholder="פרטי המכרז, לוחות זמנים, אנשי קשר נוספים..."></textarea></label>
+        <div class="actions full">
+          <button type="button" class="primary">שמירת לקוח</button>
+          <button type="reset" class="ghost">ניקוי</button>
+        </div>
+      </form>
+    </section>
+
+  </main>
+</div>
+
+</body>
+</html>
